@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeting Room Booking Calculator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="/">Calculator</a>
+      <a href="/about">About</a>
+      <a href="/api/history?limit=10">Recent History (JSON)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Coworking &amp; Meeting Room Calculator</h1>
+    <p class="subtitle">Calculate room booking cost with peak hours (09:00-18:00), equipment, and membership discounts.</p>
+
+    <form action="/calculate" method="POST" class="card form-grid">
+      <div class="field">
+        <label for="hourlyRate">Hourly Rate (KZT)</label>
+        <input
+          id="hourlyRate"
+          name="hourlyRate"
+          type="number"
+          min="100"
+          max="1000000"
+          step="50"
+          value="5000"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="startTime">Start Time</label>
+        <input
+          id="startTime"
+          name="startTime"
+          type="time"
+          value="08:00"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="endTime">End Time</label>
+        <input
+          id="endTime"
+          name="endTime"
+          type="time"
+          value="11:00"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="memberType">Member Type</label>
+        <select id="memberType" name="memberType" required>
+          <option value="guest">Guest (0% discount)</option>
+          <option value="member">Member (-20% discount)</option>
+          <option value="resident">Resident (-40% discount)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="equipment">Equipment</label>
+        <select id="equipment" name="equipment">
+          <option value="none">None (0 KZT)</option>
+          <option value="projector">Projector (+1,000 KZT)</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Calculate Booking Cost</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>Aibek Zhenisbekuly (253830) · Variant 21: Coworking and Meeting Rooms</p>
+  </footer>
+</body>
+</html>
