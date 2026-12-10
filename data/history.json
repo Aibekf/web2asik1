@@ -1,0 +1,63 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000253830",
+    "author": "Aibek Zhenisbekuly (253830)",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "memberType": "member",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 2,
+      "offPeakHours": 1,
+      "equipmentCost": 1000,
+      "discountRate": 0.2,
+      "discounts": 3600,
+      "total": 14400
+    },
+    "createdAt": "2026-09-12T10:00:00.000Z"
+  },
+  {
+    "id": "156dea26-864d-4744-95b9-0bd6f01b1a52",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "memberType": "member",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 2,
+      "offPeakHours": 1,
+      "equipmentCost": 1000,
+      "discountRate": 0.2,
+      "discounts": 3600,
+      "total": 14400
+    },
+    "createdAt": "2026-12-10T11:36:28.202Z"
+  },
+  {
+    "id": "a7493c24-7161-457d-b7de-1023659aa5e7",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "memberType": "member",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 2,
+      "offPeakHours": 1,
+      "equipmentCost": 1000,
+      "discountRate": 0.2,
+      "discounts": 3600,
+      "total": 14400
+    },
+    "createdAt": "2026-12-10T11:43:25.133Z"
+  }
+]
