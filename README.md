@@ -16,14 +16,16 @@ Plain Node.js server implementing the coworking and meeting room booking cost ca
 
 ## Endpoints
 
-- `GET /` — booking form HTML
-- `GET /style.css` — stylesheet
-- `POST /calculate` — submit form (`application/x-www-form-urlencoded`), returns result HTML (`200`) or validation errors HTML (`400`)
-- `GET /api/calculate` — query parameters calculation, returns JSON (`200`) or `ValidationError` (`400`)
-- `GET /api/history` — history list (`?limit=1..100`, default `20`), returns JSON array (`200`)
-- `GET /api/history.csv` — download history as CSV (`200`)
-- `DELETE /api/history` — clear history (`204`)
-- `GET /about` — author, student ID, variant, and domain info (`200`)
+| Method | Path | Description | Status |
+| --- | --- | --- | --- |
+| `GET` | `/` | Booking form HTML | `200` |
+| `GET` | `/style.css` | Stylesheet | `200` |
+| `POST` | `/calculate` | Submit form; renders result (`200`) or validation errors (`400`) | `200` / `400` |
+| `GET` | `/api/calculate` | Query parameters calculation (`limit`/query params) | `200` / `400` |
+| `GET` | `/api/history` | History list (`?limit=1..100`, default `20`), returns JSON array | `200` |
+| `GET` | `/api/history.csv` | Download history as CSV | `200` |
+| `DELETE` | `/api/history` | Clear history | `204` |
+| `GET` | `/about` | Author, student ID, variant, and domain info | `200` |
 
 ## Decisions
 
