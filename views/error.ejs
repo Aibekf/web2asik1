@@ -1,0 +1,12 @@
+<%- include('partials/header') %>
+<h1>Error <%= status %></h1>
+<p><%= message %></p>
+<% if (errors) { %>
+  <ul>
+    <% Object.entries(errors).forEach(([field, msg]) => { %>
+      <li><%= field %>: <%= msg %></li>
+    <% }) %>
+  </ul>
+<% } %>
+<a href="/items">Back to items</a>
+<%- include('partials/footer') %>

@@ -1,0 +1,12 @@
+<%- include('../partials/header') %>
+<h1><%= item.title %></h1>
+<% if (msg) { %><p><%= msg %></p><% } %>
+<p>Status: <%= item.status %></p>
+<p>Priority: <%= item.priority %></p>
+<p>Notes: <%= item.notes || '' %></p>
+<a href="/items/<%= item.id %>/edit">Edit</a>
+<form method="POST" action="/items/<%= item.id %>/delete" onsubmit="return confirm('Delete this item?')">
+  <button type="submit">Delete</button>
+</form>
+<a href="/items">Back to list</a>
+<%- include('../partials/footer') %>
