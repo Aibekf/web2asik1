@@ -87,8 +87,8 @@ All user-provided data is rendered with escaped EJS tags (`<%= %>`). Unescaped t
 
 ## Screenshots
 
-- `screenshots/list-filters.png` — List page with search/filter/sort
-- `screenshots/form-errors.png` — Create form with validation errors (400)
-- `screenshots/details.png` — Item details page
-- `screenshots/not-found-404.png` — 404 error page
-- `screenshots/xss-test.png` — Item titled `<script>alert(1)</script>` rendered safely as text
+- ![List page with search/filter/sort](screenshots/list-filters.png) — List page with search/filter/sort
+- ![Create form with validation errors (400)](screenshots/form-errors.png) — Create form with validation errors (400)
+- ![Item details page](screenshots/details.png) — Item details page
+- ![404 error page](screenshots/not-found-404.png) — 404 error page
+- ![XSS test: item titled `<script>alert(1)</script>` rendered safely as text](screenshots/xss-test.png)
