@@ -1,0 +1,48 @@
+<%- include('partials/header') %>
+
+<section>
+  <h1>Calculator</h1>
+
+  <% if (error) { %>
+    <p class="error"><%= error %></p>
+  <% } %>
+
+  <form method="GET" action="/calculator">
+    <label>Hourly Rate
+      <input type="number" name="hourlyRate" value="<%= input.hourlyRate %>" required />
+    </label>
+    <label>Start Time
+      <input type="time" name="startTime" value="<%= input.startTime %>" required />
+    </label>
+    <label>End Time
+      <input type="time" name="endTime" value="<%= input.endTime %>" required />
+    </label>
+    <label>Member Type
+      <select name="memberType">
+        <option value="guest" <%= input.memberType === 'guest' ? 'selected' : '' %>>guest</option>
+        <option value="member" <%= input.memberType === 'member' ? 'selected' : '' %>>member</option>
+        <option value="resident" <%= input.memberType === 'resident' ? 'selected' : '' %>>resident</option>
+      </select>
+    </label>
+    <label>Equipment
+      <select name="equipment">
+        <option value="none" <%= input.equipment === 'none' ? 'selected' : '' %>>none</option>
+        <option value="projector" <%= input.equipment === 'projector' ? 'selected' : '' %>>projector</option>
+      </select>
+    </label>
+    <button type="submit">Calculate</button>
+  </form>
+
+  <% if (result) { %>
+    <div>
+      <p>Total: <strong><%= result.total %></strong></p>
+      <p>Total hours: <%= result.totalHours %></p>
+      <p>Peak hours: <%= result.peakHours %></p>
+      <p>Off-peak hours: <%= result.offPeakHours %></p>
+      <p>Discount: <%= result.discountPercent %>%</p>
+      <p>Equipment fee: <%= result.equipmentFee %></p>
+    </div>
+  <% } %>
+</section>
+
+<%- include('partials/footer') %>

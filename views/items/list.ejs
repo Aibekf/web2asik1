@@ -1,0 +1,41 @@
+<%- include('../partials/header') %>
+<h1>Items</h1>
+<% if (msg) { %><p><%= msg %></p><% } %>
+
+<form method="GET" action="/items">
+  <label for="q">Search</label>
+  <input id="q" name="q" type="text" value="<%= filters.q %>">
+
+  <label for="status">Status</label>
+  <select id="status" name="status">
+    <option value="">All</option>
+    <option value="active" <%= filters.status === 'active' ? 'selected' : '' %>>active</option>
+    <option value="draft" <%= filters.status === 'draft' ? 'selected' : '' %>>draft</option>
+    <option value="archived" <%= filters.status === 'archived' ? 'selected' : '' %>>archived</option>
+  </select>
+
+  <label for="sort">Sort</label>
+  <select id="sort" name="sort">
+    <option value="createdAt" <%= filters.sort === 'createdAt' ? 'selected' : '' %>>createdAt</option>
+    <option value="title" <%= filters.sort === 'title' ? 'selected' : '' %>>title</option>
+    <option value="updatedAt" <%= filters.sort === 'updatedAt' ? 'selected' : '' %>>updatedAt</option>
+  </select>
+
+  <label for="order">Order</label>
+  <select id="order" name="order">
+    <option value="desc" <%= filters.order === 'desc' ? 'selected' : '' %>>desc</option>
+    <option value="asc" <%= filters.order === 'asc' ? 'selected' : '' %>>asc</option>
+  </select>
+
+  <button type="submit">Apply</button>
+</form>
+
+<ul>
+  <% items.forEach((item) => { %>
+    <li>
+      <a href="/items/<%= item.id %>"><%= item.title %></a>
+      <span>(<%= item.status %>, priority <%= item.priority %>)</span>
+    </li>
+  <% }) %>
+</ul>
+<%- include('../partials/footer') %>

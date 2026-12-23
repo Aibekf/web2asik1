@@ -1,0 +1,31 @@
+<%- include('../partials/header') %>
+<h1><%= isEdit ? 'Edit Item' : 'New Item' %></h1>
+
+<% if (errors) { %>
+  <ul>
+    <% Object.entries(errors).forEach(([field, message]) => { %>
+      <li><%= field %>: <%= message %></li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<form method="POST" action="<%= action %>">
+  <label for="title">Title</label>
+  <input id="title" name="title" type="text" minlength="2" maxlength="200" required value="<%= item.title || '' %>">
+
+  <label for="status">Status</label>
+  <select id="status" name="status" required>
+    <option value="active" <%= item.status === 'active' ? 'selected' : '' %>>active</option>
+    <option value="draft" <%= item.status === 'draft' ? 'selected' : '' %>>draft</option>
+    <option value="archived" <%= item.status === 'archived' ? 'selected' : '' %>>archived</option>
+  </select>
+
+  <label for="priority">Priority</label>
+  <input id="priority" name="priority" type="number" min="1" max="5" step="1" required value="<%= item.priority || 3 %>">
+
+  <label for="notes">Notes</label>
+  <textarea id="notes" name="notes" maxlength="500"><%= item.notes || '' %></textarea>
+
+  <button type="submit">Save</button>
+</form>
+<%- include('../partials/footer') %>
