@@ -1,0 +1,83 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Aibek Zhenisbekuly SE2522 253830",
+    "status": "active",
+    "priority": 5,
+    "notes": "Seed record with student details",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Express Router Audit",
+    "status": "active",
+    "priority": 4,
+    "notes": "Verify route order",
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "EJS Escaping Check",
+    "status": "active",
+    "priority": 3,
+    "notes": "Use escaped tags",
+    "createdAt": "2026-12-03T10:00:00.000Z",
+    "updatedAt": "2026-12-03T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "JSON Repository Sync",
+    "status": "draft",
+    "priority": 2,
+    "notes": "Prepare for PostgreSQL in A3",
+    "createdAt": "2026-12-04T10:00:00.000Z",
+    "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "PRG Redirect Review",
+    "status": "active",
+    "priority": 4,
+    "notes": "Confirm 303 status",
+    "createdAt": "2026-12-05T10:00:00.000Z",
+    "updatedAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111106",
+    "title": "Logger Timing Check",
+    "status": "draft",
+    "priority": 1,
+    "notes": "Measure finish event",
+    "createdAt": "2026-12-06T10:00:00.000Z",
+    "updatedAt": "2026-12-06T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111107",
+    "title": "Legacy Archive Entry",
+    "status": "archived",
+    "priority": 2,
+    "notes": "Cannot reopen directly",
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "updatedAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111108",
+    "title": "Calculator Endpoint Test",
+    "status": "active",
+    "priority": 3,
+    "notes": "Keep A1 logic intact",
+    "createdAt": "2026-12-08T10:00:00.000Z",
+    "updatedAt": "2026-12-08T10:00:00.000Z"
+  },
+  {
+    "id": "728b766f-f0f4-488f-b931-b4b404de8593",
+    "title": "<script>alert(1)</script>",
+    "status": "active",
+    "priority": "3",
+    "notes": "",
+    "createdAt": "2026-12-23T12:14:01.374Z",
+    "updatedAt": "2026-12-23T12:14:01.374Z"
+  }
+]
